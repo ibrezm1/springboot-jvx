@@ -1,0 +1,3 @@
+console.log("JVX file successfully loaded and executed!");
+document.getElementById('status').innerText = "JVX loaded successfully! ✅";
+document.body.style.backgroundColor = "#e8f5e9";
